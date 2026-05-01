@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HAPPY AYANG DAYY</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    color: #333;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 40px;
+    color: #ff0066;
+}
+
+p {
+    font-size: 18px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+img {
+    width: 100%;
+    border-radius: 15px;
+    margin-top: 10px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #ff0066;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.hidden {
+    display: none;
+}
+
+#blowBtn:disabled {
+    background: #ccc;
+    cursor: default;
+}
+</style>
+</head>
+
+<body>
+
+<h1>HAPPY AYANG DAYY 🎉🥳😘</h1>
+
+<div class="card">
+    <img src="foto1.jpg">
+    <img src="foto2.jpg">
+    <img src="foto3.jpg">
+</div>
+
+<div class="card">
+    <p>
+    Beli roti di pasar malam, rotinya manis dibeli dua.<br>
+    Selamat ulang tahun wahai kekasihku yang diam-diam,<br>
+    semoga panjang umur dan makin sayang sama aku juga. 🥹❤️<br><br>
+
+    semoga tambah dewasa,<br>
+    makin sehat,<br>
+    makin gemoy 😤<br>
+    makin seksoy 😳<br>
+    makin favorit 🗿<br><br>
+
+    dan yang paling penting...<br>
+    makin sayang sama aku 😤 (ini wajib ya)
+    </p>
+</div>
+
+<div class="card">
+    <p id="jokes" class="hidden">
+        btw...<br><br>
+
+        Ikan lele di dalam ember, goyang-goyang minta dimasak.<br>
+        Cintaku padamu lebih dalam dari ember,<br>
+        walaupun kamu sering bikin aku capek mikir. 😄💕<br><br>
+
+        tapi gapapa…<br>
+        karena aku tetep sayang 😭❤️<br><br>
+
+        i love you more than kuota unlimited 💖
+    </p>
+
+    <button onclick="showJokes()">klik ini ya 😏</button>
+</div>
+
+<!-- CAKE SECTION -->
+<div class="card" style="text-align:center;">
+  <p style="color:#ff0066; font-weight:bold;">tiup lilinnya ya sayang! 🕯️</p>
+  <div id="cakeWrap" onclick="blowCandles()" style="cursor:pointer; display:inline-block; position:relative;">
+    <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+      <ellipse cx="100" cy="178" rx="80" ry="10" fill="#f5c6d0"/>
+      <rect x="28" y="140" width="144" height="38" rx="10" fill="#ff6699"/>
+      <rect x="28" y="140" width="144" height="12" rx="6" fill="#ff85ad"/>
+      <rect x="44" y="100" width="112" height="44" rx="10" fill="#ff85ad"/>
+      <rect x="44" y="100" width="112" height="12" rx="6" fill="#ffaac8"/>
+      <ellipse cx="55" cy="140" rx="10" ry="6" fill="white"/>
+      <ellipse cx="85" cy="140" rx="10" ry="6" fill="white"/>
+      <ellipse cx="115" cy="140" rx="10" ry="6" fill="white"/>
+      <ellipse cx="145" cy="140" rx="10" ry="6" fill="white"/>
+      <ellipse cx="65" cy="100" rx="9" ry="5" fill="white"/>
+      <ellipse cx="100" cy="100" rx="9" ry="5" fill="white"/>
+      <ellipse cx="135" cy="100" rx="9" ry="5" fill="white"/>
+      <circle cx="60" cy="155" r="4" fill="#ffeb3b"/>
+      <circle cx="85" cy="158" r="3" fill="#fff176"/>
+      <circle cx="115" cy="155" r="4" fill="#ffeb3b"/>
+      <circle cx="140" cy="158" r="3" fill="#fff176"/>
+      <circle cx="72" cy="118" r="3" fill="#ffeb3b"/>
+      <circle cx="100" cy="115" r="4" fill="#fff176"/>
+      <circle cx="128" cy="118" r="3" fill="#ffeb3b"/>
+      <rect x="70" y="76" width="10" height="28" rx="4" fill="#ffaad4"/>
+      <ellipse id="f1" cx="75" cy="73" rx="5" ry="7" fill="#ffcc00" style="transition:opacity 0.3s"/>
+      <ellipse id="f1i" cx="75" cy="74" rx="2.5" ry="4" fill="white" opacity="0.6" style="transition:opacity 0.3s"/>
+      <rect x="95" y="70" width="10" height="34" rx="4" fill="#b3d9ff"/>
+      <ellipse id="f2" cx="100" cy="67" rx="5" ry="7" fill="#ffcc00" style="transition:opacity 0.3s"/>
+      <ellipse id="f2i" cx="100" cy="68" rx="2.5" ry="4" fill="white" opacity="0.6" style="transition:opacity 0.3s"/>
+      <rect x="120" y="76" width="10" height="28" rx="4" fill="#b3ffcc"/>
+      <ellipse id="f3" cx="125" cy="73" rx="5" ry="7" fill="#ffcc00" style="transition:opacity 0.3s"/>
+      <ellipse id="f3i" cx="125" cy="74" rx="2.5" ry="4" fill="white" opacity="0.6" style="transition:opacity 0.3s"/>
+    </svg>
+  </div>
+  <p style="font-size:13px; color:#aaa;">klik kue atau tombol di bawah</p>
+  <button onclick="blowCandles()" id="blowBtn">tiup lilin 💨</button>
+  <div id="wishBubble" class="hidden" style="background:#fff0f5; border:1.5px solid #ffb3cc; border-radius:16px; padding:16px 18px; margin-top:16px; font-size:15px; color:#cc0055; line-height:1.8; text-align:left;">
+    <p style="margin:0 0 10px; font-style:italic;">Beli roti di pasar malam, rotinya manis dibeli dua.<br>Selamat ulang tahun wahai kekasihku yang diam-diam,<br>semoga panjang umur dan makin sayang sama aku juga. 🎂❤️</p>
+    <hr style="border:none; border-top:1px dashed #ffb3cc; margin:10px 0;">
+    <p style="margin:0; font-style:italic;">Ikan lele di dalam ember, goyang-goyang minta dimasak.<br>Cintaku padamu lebih dalam dari ember,<br>walaupun kamu sering bikin aku capek mikir. 😄💕</p>
+  </div>
+</div>
+
+<script>
+function showJokes() {
+    document.getElementById("jokes").classList.remove("hidden");
+}
+
+var blown = false;
+var confColors = ['#ff6699','#ffcc00','#ff9a9e','#b3d9ff','#b3ffcc','#ff0066'];
+
+function blowCandles() {
+  if (blown) return;
+  blown = true;
+  ['f1','f1i','f2','f2i','f3','f3i'].forEach(function(id) {
+    document.getElementById(id).style.opacity = '0';
+  });
+  document.getElementById('blowBtn').disabled = true;
+  document.getElementById('blowBtn').textContent = 'lilin sudah mati! ✨';
+  launchConfetti();
+  setTimeout(function() {
+    document.getElementById('wishBubble').classList.remove('hidden');
+  }, 600);
+}
+
+function launchConfetti() {
+  var wrap = document.getElementById('cakeWrap');
+  for (var i = 0; i < 22; i++) {
+    (function(i) {
+      setTimeout(function() {
+        var el = document.createElement('div');
+        el.style.cssText = 'position:absolute;width:8px;height:8px;border-radius:2px;pointer-events:none;background:' + confColors[Math.floor(Math.random()*confColors.length)] + ';left:' + (Math.random()*180+10) + 'px;top:60px;animation:fall 1.2s ease-out forwards;';
+        wrap.appendChild(el);
+        setTimeout(function(){ el.remove(); }, 1300);
+      }, i * 55);
+    })(i);
+  }
+}
+</script>
+
+<style>
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(120px) rotate(720deg); opacity: 0; }
+}
+</style>
+
+</body>
+</html>
